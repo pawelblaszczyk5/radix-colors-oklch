@@ -1,3 +1,10 @@
+/*
+MIT License https://github.com/radix-ui/colors/blob/74c841c9ae9456bb83dd7d438b3988670c31f76a/LICENSE
+
+Copyright (c) 2021-2022 Modulz
+Copyright (c) 2022-Present WorkOS
+*/
+
 const gray = {
   1: "oklch(0.9909 0 0)",
   2: "oklch(0.981 0 0)",
